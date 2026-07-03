@@ -1,0 +1,6 @@
+# 로컬 미리보기 전용 (배포 불필요)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
